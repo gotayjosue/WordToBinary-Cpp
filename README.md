@@ -1,38 +1,33 @@
 # Word to Binary Converter
 
-A console-based C++ application that converts words or sentences into their ASCII binary representation.
+# Overview
 
-## Key Features
-- **Interactive Interface:** Continuously prompts for input until the user types `exit`.
-- **Character Conversion:** Converts every distinct character (including spaces) to an 8-bit binary string.
-- **Save to File:** Automatically logs all conversions by appending them to a `history.txt` file.
+This project is a Word to Binary Converter written in C++. The goal is to deepen my understanding of C++ language features, including object-oriented programming, dynamic memory management, and the use of the Standard Template Library (STL).
 
-## Requirements Met
-This implementation successfully demonstrates all the requested basic and advanced concepts:
-- **Variables:** Utilized for user input and loop conditions.
-- **Expressions:** Operations to manipulate string sizes and conversions.
-- **Conditionals:** Handling missing inputs, exit statements, and checking file stream states.
-- **Loops:** Includes `while` for maintaining the program instance and `for` loops to iterate through letters.
-- **Functions:** Includes an isolated function `saveToFile` mapped out to manage history files.
-- **Classes:** Uses a core logic separation with classes (`IConverter` base, `AsciiBinaryConverter` derived).
-- **STL Data Structures:** Demonstrates heavy use of `std::string` and `std::vector<std::string>`.
-- **Advanced 1: File I/O:** Logging the original string and the resulting binary format safely to `history.txt`. *(Additional Requirement)*
-- **Advanced 2: Inheritance & Virtual Functions:** The converter class system stems from a base abstract interface (`IConverter`) that is inherited overriding its purely virtual function `convert`. *(Additional Requirement)*
-- **Advanced 3: Dynamic Generation:** Implementation dynamically instantiates the `AsciiBinaryConverter` utilizing the `new` operator and properly purges it with `delete` upon halting. *(Additional Requirement)*
+The software allows users to input any word or sentence, converts each character to its binary (8-bit) representation, and displays the result. It also saves a history of conversions to a text file for later review. This project helped me practice inheritance, virtual functions, file I/O, and dynamic memory in C++.
 
-## How to Run
+You can watch a demonstration and walkthrough of the code, where I explain the main C++ concepts used:
 
-1. Open your terminal or developer prompt.
-2. Navigate to this directory.
-3. Compile the program using a C++ compiler. Examples:
-   - For Visual Studio / MSVC Developer Command Prompt:
-     ```
-     cl main.cpp /EHsc
-     ```
-   - For GCC / MinGW:
-     ```
-     g++ main.cpp -o converter.exe
-     ```
-4. Run the generated executable (`converter.exe`).
+[Software Demo Video](http://youtube.link.goes.here)
 
-Thank you!
+# Development Environment
+
+- Visual Studio Code
+- Microsoft Visual C++ (cl.exe)
+- Windows 11
+
+Programming Language and Libraries:
+- C++
+- STL: `<iostream>`, `<string>`, `<vector>`, `<bitset>`, `<fstream>`
+
+# Useful Websites
+
+- [cplusplus.com - C++ Reference](https://cplusplus.com/)
+- [cppreference.com](https://en.cppreference.com/)
+- [Stack Overflow](https://stackoverflow.com/)
+
+# Future Work
+
+- Improve user interface in the console
+- Allow inverted convertion (Binary to text)
+- Add support for others code systems (UTF-8, etc.)
